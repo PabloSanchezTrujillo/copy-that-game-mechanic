@@ -1,0 +1,16 @@
+{
+    "name": "01_CopyMechanic",
+    "rootNamespace": "",
+    "references": [
+        "GUID:47f3a5ad76da1c34db6b1e970a1b8933"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
