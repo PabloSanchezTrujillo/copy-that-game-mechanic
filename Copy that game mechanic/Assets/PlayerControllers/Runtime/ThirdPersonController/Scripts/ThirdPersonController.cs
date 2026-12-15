@@ -1,4 +1,7 @@
-﻿using UnityEngine;
+﻿using System;
+
+using UnityEngine;
+using Random = UnityEngine.Random;
 #if ENABLE_INPUT_SYSTEM
 using UnityEngine.InputSystem;
 #endif
@@ -387,11 +390,6 @@ namespace StarterAssets
             {
                 AudioSource.PlayClipAtPoint(LandingAudioClip, transform.TransformPoint(_controller.center), FootstepAudioVolume);
             }
-        }
-
-        private void OnThrow()
-        {
-            Debug.Log("Throw");
         }
     }
 }
