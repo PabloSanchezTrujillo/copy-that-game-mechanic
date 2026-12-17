@@ -47,7 +47,7 @@
                     "priority": 0
                 },
                 {
-                    "name": "Throw",
+                    "name": "MainAction",
                     "type": "Button",
                     "id": "ce8606ab-6e55-4bd7-860a-726170e6f408",
                     "expectedControlType": "",
@@ -57,9 +57,19 @@
                     "priority": 0
                 },
                 {
-                    "name": "ExecuteAction",
+                    "name": "SecondaryAction",
                     "type": "Button",
-                    "id": "340092b5-166c-4d4f-8eca-f22be2cabb76",
+                    "id": "c717ab2a-8f99-487d-873d-a7197b081cb5",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false,
+                    "priority": 0
+                },
+                {
+                    "name": "AuxiliarAction",
+                    "type": "Button",
+                    "id": "9a7a939f-4c99-4063-b08d-98bcc69e0f26",
                     "expectedControlType": "",
                     "processors": "",
                     "interactions": "",
@@ -236,7 +246,7 @@
                 {
                     "name": "",
                     "id": "c8fcd86e-dcfd-4f88-8e93-b638cdbf3320",
-                    "path": "<Gamepad>/leftTrigger",
+                    "path": "<Gamepad>/rightTrigger",
                     "interactions": "",
                     "processors": "",
                     "groups": "Gamepad",
@@ -251,7 +261,7 @@
                     "interactions": "",
                     "processors": "",
                     "groups": ";KeyboardMouse",
-                    "action": "Throw",
+                    "action": "MainAction",
                     "isComposite": false,
                     "isPartOfComposite": false
                 },
@@ -262,29 +272,51 @@
                     "interactions": "",
                     "processors": "",
                     "groups": ";Gamepad",
-                    "action": "Throw",
+                    "action": "MainAction",
                     "isComposite": false,
                     "isPartOfComposite": false
                 },
                 {
                     "name": "",
-                    "id": "6828f1fb-0617-4156-93ef-757b05e95f4a",
+                    "id": "0a7242fa-1233-4437-9be4-68d83616273c",
+                    "path": "<Keyboard>/q",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": ";KeyboardMouse",
+                    "action": "SecondaryAction",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "6372c437-d897-49ba-ab26-73df5963bb56",
+                    "path": "<Gamepad>/buttonWest",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": ";Gamepad",
+                    "action": "SecondaryAction",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "d9df9b9d-d7d3-4282-ae90-3617e00320cf",
                     "path": "<Keyboard>/f",
                     "interactions": "",
                     "processors": "",
                     "groups": ";KeyboardMouse",
-                    "action": "ExecuteAction",
+                    "action": "AuxiliarAction",
                     "isComposite": false,
                     "isPartOfComposite": false
                 },
                 {
                     "name": "",
-                    "id": "f51dd58f-0417-4fe1-9588-d20b2696f048",
+                    "id": "cea2912d-d025-4264-a6a4-5e5788d50ce2",
                     "path": "<Gamepad>/rightShoulder",
                     "interactions": "",
                     "processors": "",
                     "groups": ";Gamepad",
-                    "action": "ExecuteAction",
+                    "action": "AuxiliarAction",
                     "isComposite": false,
                     "isPartOfComposite": false
                 }

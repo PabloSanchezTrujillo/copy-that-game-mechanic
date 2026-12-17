@@ -632,7 +632,7 @@ GameObject:
   - component: {fileID: 415907174}
   - component: {fileID: 415907173}
   - component: {fileID: 415907172}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Body
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -648,8 +648,8 @@ Transform:
   m_GameObject: {fileID: 415907170}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0.1337223, y: 1.3, z: 0.23763466}
-  m_LocalScale: {x: 2.5, y: 2.5, z: 2.5}
+  m_LocalPosition: {x: 0.1337223, y: 0.92, z: 0.23763466}
+  m_LocalScale: {x: 2.5, y: 1.7, z: 2.5}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 1077675893}
@@ -814,6 +814,10 @@ PrefabInstance:
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 1925873226565265918, guid: 2553cec8fdb3eb643bbe9f2ec880c472, type: 3}
+      propertyPath: m_DefaultActionMap
+      value: f62a4b92-ef5e-4175-8f4c-c9075429d32c
+      objectReference: {fileID: 0}
+    - target: {fileID: 1925873226565265918, guid: 2553cec8fdb3eb643bbe9f2ec880c472, type: 3}
       propertyPath: m_NotificationBehavior
       value: 1
       objectReference: {fileID: 0}
@@ -870,7 +874,7 @@ GameObject:
   - component: {fileID: 683180292}
   - component: {fileID: 683180291}
   - component: {fileID: 683180290}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Body
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1088,7 +1092,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 01_CopyMechanic::PossessionHatBehaviour
   currentPossessedObject: {fileID: 1951345766}
-  throwingDistance: 3
+  throwingDistance: 5
   retrieveTime: 0.5
   followCamera: {fileID: 1142578495}
 --- !u!1 &1077675892
@@ -1103,7 +1107,7 @@ GameObject:
   - component: {fileID: 1077675896}
   - component: {fileID: 1077675895}
   - component: {fileID: 1077675894}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Eyes
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1223,7 +1227,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1394169468}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Possession Hat Root
   m_TagString: Player
   m_Icon: {fileID: 0}
@@ -1239,7 +1243,7 @@ Transform:
   m_GameObject: {fileID: 1394169467}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: 2.82, z: 0}
+  m_LocalPosition: {x: 0, y: 1.96, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -1254,7 +1258,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1708372916}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Possession Hat Root
   m_TagString: Player
   m_Icon: {fileID: 0}
@@ -1288,7 +1292,7 @@ GameObject:
   - component: {fileID: 1858811182}
   - component: {fileID: 1858811181}
   - component: {fileID: 1858811180}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Eyes
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1514,7 +1518,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c99db44628efb8e43bb72886703b82fe, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 01_CopyMechanic::PossessableCharacter
-  <IsPossessed>k__BackingField: 0
+  <IsPossessed>k__BackingField: 1
+  <possessedMaterial>k__BackingField: {fileID: 0}
+  <noPossessedMaterial>k__BackingField: {fileID: 0}
+  <meshRenderer>k__BackingField: {fileID: 0}
   <CharacterControllersComponents>k__BackingField:
   - {fileID: 1951345764}
   - {fileID: 1951345763}
@@ -1547,7 +1554,7 @@ Transform:
   m_GameObject: {fileID: 2011692463}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: 2, z: 0}
+  m_LocalPosition: {x: 0, y: 2.09, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -1693,7 +1700,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   m_Actions: {fileID: -944628639613478452, guid: 4419d82f33d36e848b3ed5af4c8da37e, type: 3}
-  m_NotificationBehavior: 0
+  m_NotificationBehavior: 1
   m_UIInputModule: {fileID: 0}
   m_DeviceLostEvent:
     m_PersistentCalls:
@@ -1796,13 +1803,13 @@ CharacterController:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Height: 3.55
+  m_Height: 1.06
   m_Radius: 2.03
   m_SlopeLimit: 45
   m_StepOffset: 0.25
   m_SkinWidth: 0.02
   m_MinMoveDistance: 0
-  m_Center: {x: 0.1, y: 2.07, z: 0.2}
+  m_Center: {x: 0.1, y: 2.11, z: 0.2}
 --- !u!114 &1925873224697253525
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1822,7 +1829,7 @@ MonoBehaviour:
   LandingAudioClip: {fileID: 0}
   FootstepAudioClips: []
   FootstepAudioVolume: 0.5
-  JumpHeight: 1.2
+  JumpHeight: 0
   Gravity: -15
   JumpTimeout: 0.5
   FallTimeout: 0.15
@@ -1852,7 +1859,7 @@ GameObject:
   - component: {fileID: 1925873224697253522}
   - component: {fileID: 2468714030846446660}
   - component: {fileID: 7292828519837121791}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Big Possessable Character
   m_TagString: Player
   m_Icon: {fileID: 0}
@@ -1874,7 +1881,7 @@ GameObject:
   - component: {fileID: 1925873226825354141}
   - component: {fileID: 2468714030424410443}
   - component: {fileID: 7292828519143504370}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Jumpy Possessable Character
   m_TagString: Player
   m_Icon: {fileID: 0}
@@ -1934,7 +1941,7 @@ CharacterController:
   m_Enabled: 1
   serializedVersion: 3
   m_Height: 3
-  m_Radius: 0.8
+  m_Radius: 1
   m_SlopeLimit: 45
   m_StepOffset: 0.25
   m_SkinWidth: 0.02
@@ -1953,7 +1960,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   m_Actions: {fileID: -944628639613478452, guid: 4419d82f33d36e848b3ed5af4c8da37e, type: 3}
-  m_NotificationBehavior: 0
+  m_NotificationBehavior: 1
   m_UIInputModule: {fileID: 0}
   m_DeviceLostEvent:
     m_PersistentCalls:
@@ -2087,7 +2094,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 6074239116376650445}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: PlayerCameraRoot
   m_TagString: CinemachineTarget
   m_Icon: {fileID: 0}
@@ -2133,7 +2140,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 6074239117035698114}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: PlayerCameraRoot
   m_TagString: CinemachineTarget
   m_Icon: {fileID: 0}
@@ -2170,6 +2177,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 01_CopyMechanic::JumpyPossessableCharacter
   <IsPossessed>k__BackingField: 0
+  <possessedMaterial>k__BackingField: {fileID: 2100000, guid: 56fdc5a545c7aa2408864cfd67359db0, type: 2}
+  <noPossessedMaterial>k__BackingField: {fileID: 2100000, guid: 1ef2fea59c7418448a4974e72b0313be, type: 2}
+  <meshRenderer>k__BackingField: {fileID: 683180291}
   <CharacterControllersComponents>k__BackingField:
   - {fileID: 1925873226825354138}
   - {fileID: 7292828519143504369}
@@ -2207,6 +2217,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 01_CopyMechanic::BigPossessableCharacter
   <IsPossessed>k__BackingField: 0
+  <possessedMaterial>k__BackingField: {fileID: 2100000, guid: 9542cbdfbcf87fd48a7001cb8ceaa2ff, type: 2}
+  <noPossessedMaterial>k__BackingField: {fileID: 2100000, guid: 1ef2fea59c7418448a4974e72b0313be, type: 2}
+  <meshRenderer>k__BackingField: {fileID: 415907173}
   <CharacterControllersComponents>k__BackingField:
   - {fileID: 1925873224697253525}
   - {fileID: 7292828519837121790}
@@ -2214,9 +2227,6 @@ MonoBehaviour:
   - {fileID: 2468714030846446660}
   <HatRoot>k__BackingField: {fileID: 1394169468}
   <CameraRoot>k__BackingField: {fileID: 6074239117035698114}
-  possessedMaterial: {fileID: 2100000, guid: 9542cbdfbcf87fd48a7001cb8ceaa2ff, type: 2}
-  noPossessedMaterial: {fileID: 2100000, guid: 1ef2fea59c7418448a4974e72b0313be, type: 2}
-  meshRenderer: {fileID: 415907173}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
