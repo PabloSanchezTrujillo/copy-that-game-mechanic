@@ -475,6 +475,7 @@ MonoBehaviour:
   playerInput: {fileID: 2141922122}
   cameraTransform: {fileID: 330585546}
   axeThrowingForce: 100
+  recallDuration: 0.5
 --- !u!54 &369104777
 Rigidbody:
   m_ObjectHideFlags: 0
@@ -1091,7 +1092,7 @@ Transform:
   m_GameObject: {fileID: 1107526943}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -4.71, y: 2.5, z: 18.30506}
+  m_LocalPosition: {x: -5.56, y: 2.5, z: 18.30506}
   m_LocalScale: {x: 10, y: 5, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -1107,7 +1108,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1511622685}
   m_Layer: 0
-  m_Name: GameObject
+  m_Name: AxeSnapPoint
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1122,7 +1123,7 @@ Transform:
   m_GameObject: {fileID: 1511622684}
   serializedVersion: 2
   m_LocalRotation: {x: -0.32059553, y: -0, z: -0, w: 0.9472162}
-  m_LocalPosition: {x: 0.050000012, y: 0.430377, z: 0.17082801}
+  m_LocalPosition: {x: 0.050000012, y: 0.449, z: 0.411}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []

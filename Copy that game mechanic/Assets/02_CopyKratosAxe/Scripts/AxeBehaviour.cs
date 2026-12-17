@@ -1,3 +1,4 @@
+using System;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
@@ -15,16 +16,24 @@ public class AxeBehaviour : MonoBehaviour
     [SerializeField]
     private float axeThrowingForce;
 
+    [SerializeField]
+    private float recallDuration = 0.5f;
+
     private Rigidbody _rigidbody;
+    private BoxCollider _boxCollider;
     private InputAction _mainAction;
     private InputAction _secondaryAction;
     private bool _isThrowed = false;
+    private bool _isRecalling = false;
+    private BezierSpline recallBezierSpline;
+    private float _recallElapsedTime;
 
     private void Awake()
     {
         _mainAction = playerInput.actions["MainAction"];
         _secondaryAction = playerInput.actions["SecondaryAction"];
         _rigidbody = GetComponent<Rigidbody>();
+        _boxCollider = GetComponent<BoxCollider>();
     }
     
     private void OnEnable()
@@ -37,6 +46,32 @@ public class AxeBehaviour : MonoBehaviour
     {
         _mainAction.performed -= ThrowAxe;
         _secondaryAction.performed -= RecallAxe;
+    }
+
+    private void Update()
+    {
+        if(!_isRecalling)
+            return;
+        
+        // El final de la curva sigue a la mano, por si el personaje se mueve durante el regreso
+        recallBezierSpline.ControlPoints[3] = axeRoot.position;
+
+        // Avanza el tiempo y lo convierte en t (0 = inicio, 1 = final)
+        _recallElapsedTime += Time.deltaTime;
+        float t = Mathf.Clamp01(_recallElapsedTime / recallDuration);
+        
+        transform.position = recallBezierSpline.GetPoint(t);
+        transform.rotation = axeRoot.rotation;
+
+        // Axe gets to the end of the spline
+        if (t >= 1f)
+        {
+            transform.parent = axeRoot;
+            transform.localPosition = Vector3.zero;
+            transform.localRotation = Quaternion.identity;
+            _isThrowed = false;
+            _isRecalling = false;
+        }
     }
 
     private void ThrowAxe(InputAction.CallbackContext context)
@@ -54,12 +89,12 @@ public class AxeBehaviour : MonoBehaviour
         float cameraVertical = cameraForward.y;
         float cameraHorizontal = new Vector2(cameraForward.x, cameraForward.z).magnitude;
 
+        UnfreezeAxe();
+        
         // Dirección final: hacia donde mira el personaje, con el ángulo vertical de la cámara.
         // Ya tiene longitud 1 porque cameraForward es unitario
         Vector3 throwingDirection = characterForward * cameraHorizontal + Vector3.up * cameraVertical;
         _rigidbody.AddForce(throwingDirection * axeThrowingForce, ForceMode.Impulse);
-        
-        UnfreezeAxe();
         
         transform.parent = null;
         _isThrowed = true;
@@ -67,24 +102,32 @@ public class AxeBehaviour : MonoBehaviour
 
     private void RecallAxe(InputAction.CallbackContext context)
     {
+        if (!_isThrowed || _isRecalling)
+            return;
+
+        recallBezierSpline = new BezierSpline(transform.position, axeRoot.position);
+        _recallElapsedTime = 0f;
         FreezeAxe();
         
-        transform.parent = axeRoot;
-        transform.position = axeRoot.position;
-        transform.rotation = axeRoot.rotation;
-        
-        _isThrowed = false;
+        _isRecalling = true;
     }
 
     private void FreezeAxe()
     {
+        _boxCollider.isTrigger = true;
         _rigidbody.constraints = RigidbodyConstraints.FreezeAll;
         _rigidbody.useGravity = false;
     }
 
     private void UnfreezeAxe()
     {
+        _boxCollider.isTrigger = false;
         _rigidbody.constraints = RigidbodyConstraints.None;
         _rigidbody.useGravity = true;
+    }
+
+    private void OnCollisionEnter(Collision collision)
+    {
+        throw new NotImplementedException();
     }
 }
