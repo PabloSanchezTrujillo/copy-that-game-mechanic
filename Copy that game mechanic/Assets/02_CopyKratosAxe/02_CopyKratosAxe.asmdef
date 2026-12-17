@@ -1,0 +1,19 @@
+{
+    "name": "02_CopyKratosAxe",
+    "rootNamespace": "",
+    "references": [
+        "GUID:47f3a5ad76da1c34db6b1e970a1b8933",
+        "GUID:21046f374a25c0845adf5880bccdb30c",
+        "GUID:75469ad4d38634e559750d17036d5f7c",
+        "GUID:4307f53044263cf4b835bd812fc161a4"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

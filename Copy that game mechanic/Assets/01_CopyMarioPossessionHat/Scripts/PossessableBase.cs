@@ -28,7 +28,6 @@ public abstract class PossessableBase : MonoBehaviour
 
     public void Possess()
     {
-        Debug.Log($"Possessed {gameObject.name}");
         IsPossessed = true;
         
         foreach (MonoBehaviour component in CharacterControllersComponents)
