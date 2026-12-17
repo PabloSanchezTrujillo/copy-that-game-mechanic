@@ -1946,7 +1946,7 @@ CharacterController:
   m_StepOffset: 0.25
   m_SkinWidth: 0.02
   m_MinMoveDistance: 0
-  m_Center: {x: 0, y: 1.33, z: 0}
+  m_Center: {x: 0, y: 1.54, z: 0}
 --- !u!114 &1925873226825354141
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2187,6 +2187,7 @@ MonoBehaviour:
   - {fileID: 2468714030424410443}
   <HatRoot>k__BackingField: {fileID: 1708372916}
   <CameraRoot>k__BackingField: {fileID: 6074239116376650445}
+  autoHopWhenMoving: 1
 --- !u!114 &7292828519837121790
 MonoBehaviour:
   m_ObjectHideFlags: 0
